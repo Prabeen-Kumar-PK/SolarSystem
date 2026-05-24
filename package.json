@@ -1,0 +1,24 @@
+{
+  "name": "solar-background",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "main": "dist/solar-background.umd.js",
+  "module": "dist/solar-background.esm.js",
+  "browser": "dist/solar-background.umd.js",
+  "unpkg": "dist/solar-background.umd.js",
+  "exports": {
+    ".": {
+      "import": "./dist/solar-background.esm.js",
+      "require": "./dist/solar-background.umd.js"
+    }
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.0.12"
+  }
+}
